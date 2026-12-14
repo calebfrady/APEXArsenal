@@ -14,7 +14,7 @@ export const links = {
   helpDeskEmail: HELP_DESK_EMAIL,
   helpDesk: `mailto:${HELP_DESK_EMAIL}`,
   solicitation: env("NEXT_PUBLIC_SOLICITATION_URL", "https://sam.gov/workspace/contract/opp/17f8feb450c74fdf98a1662fcb16d4bd/view"),
-  rubric: env("NEXT_PUBLIC_RUBRIC_URL", `mailto:${HELP_DESK_EMAIL}?subject=Assessment%20rubric%20request`),
+  rubric: env("NEXT_PUBLIC_RUBRIC_URL", "/docs/APEX-Arsenal-Assessment-Rubric.pdf"),
   account: env("NEXT_PUBLIC_ACCOUNT_URL", REGISTRATION_PORTAL),
   submit: env("NEXT_PUBLIC_SUBMIT_URL", REGISTRATION_PORTAL),
   manageSubmission: env("NEXT_PUBLIC_MANAGE_SUBMISSION_URL", REGISTRATION_PORTAL),

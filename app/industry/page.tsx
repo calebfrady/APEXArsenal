@@ -122,7 +122,7 @@ export default function IndustryPage() {
         <Rows items={pitchElements} />
         <div className="links-row">
           <a href={links.solicitation} target="_blank" rel="noopener noreferrer">Read the Solicitation</a>
-          <a href={links.rubric}>View Assessment Rubric</a>
+          <a href={links.rubric} target="_blank" rel="noopener noreferrer">View Assessment Rubric</a>
         </div>
       </Section>
 
