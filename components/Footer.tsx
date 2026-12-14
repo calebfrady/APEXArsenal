@@ -60,7 +60,7 @@ export default function Footer() {
               <a href={links.solicitation} target="_blank" rel="noopener noreferrer">Read the Solicitation</a>
             </li>
             <li>
-              <a href={links.rubric}>Assessment Rubric</a>
+              <a href={links.rubric} target="_blank" rel="noopener noreferrer">Assessment Rubric</a>
             </li>
           </ul>
           {SUBMISSIONS_CLOSED && <OpeningNote className="opening-note--footer" />}
