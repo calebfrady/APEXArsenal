@@ -15,6 +15,7 @@ export const links = {
   helpDesk: `mailto:${HELP_DESK_EMAIL}`,
   solicitation: env("NEXT_PUBLIC_SOLICITATION_URL", "https://sam.gov/workspace/contract/opp/17f8feb450c74fdf98a1662fcb16d4bd/view"),
   slickSheet: env("NEXT_PUBLIC_SLICK_SHEET_URL", "/docs/APEX-Arsenal-Slick-Sheet-Dec-2026.pdf"),
+  submissionChecklist: env("NEXT_PUBLIC_SUBMISSION_CHECKLIST_URL", "/docs/APEX-Arsenal-Submission-Checklist.pdf"),
   rubric: env("NEXT_PUBLIC_RUBRIC_URL", "/docs/APEX-Arsenal-Assessment-Rubric.pdf"),
   account: env("NEXT_PUBLIC_ACCOUNT_URL", REGISTRATION_PORTAL),
   submit: env("NEXT_PUBLIC_SUBMIT_URL", REGISTRATION_PORTAL),

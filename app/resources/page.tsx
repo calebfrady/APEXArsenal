@@ -59,8 +59,9 @@ export default function ResourcesPage() {
               <Button href={links.solicitation} variant="outline">
                 Read the Solicitation
               </Button>
-              <Button href={links.slickSheet} variant="outline">
-                Read the Slick Sheet
+              <Button href={links.slickSheet}>Read the Slick Sheet</Button>
+              <Button href={links.submissionChecklist} variant="outline">
+                Read the Submission Checklist
               </Button>
             </div>
           </div>
