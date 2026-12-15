@@ -59,6 +59,9 @@ export default function ResourcesPage() {
               <Button href={links.solicitation} variant="outline">
                 Read the Solicitation
               </Button>
+              <Button href={links.slickSheet} variant="outline">
+                Read the Slick Sheet
+              </Button>
             </div>
           </div>
           <div className="tile-grid" data-reveal-group>

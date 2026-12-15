@@ -13,6 +13,8 @@ type Props = {
 };
 
 const isExternal = (href: string) => /^(https?:|mailto:|tel:)/.test(href);
+/** Files served from /public (PDFs) must bypass client-side routing and open in a new tab. */
+const isDocument = (href: string) => /\.pdf($|[?#])/i.test(href);
 
 export default function Button({ href, children, variant = "primary", onDark, glyph = true, className = "", disabled }: Props) {
   const cls = ["btn", `btn--${variant}`, onDark ? "btn--on-dark" : "", disabled ? "btn--disabled" : "", className]
@@ -35,8 +37,8 @@ export default function Button({ href, children, variant = "primary", onDark, gl
       </span>
     );
   }
-  if (isExternal(href)) {
-    const external = href.startsWith("http");
+  if (isExternal(href) || isDocument(href)) {
+    const external = href.startsWith("http") || isDocument(href);
     return (
       <a className={cls} href={href} {...(external ? { target: "_blank", rel: "noopener noreferrer" } : {})}>
         {inner}
